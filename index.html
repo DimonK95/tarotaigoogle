@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Tarot AI</title>
+  <meta name="description" content="Privacy Policy for the Tarot AI application by Nexwit Ltd." />
+  <style>
+    :root{
+      --bg:#0b0f19;
+      --card:#111827;
+      --text:#f3f4f6;
+      --muted:#b8c1d9;
+      --line:rgba(255,255,255,.10);
+      --accent:#c084fc;
+      --accent2:#fbbf24;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background:
+        radial-gradient(1100px 680px at 18% -8%, rgba(192,132,252,.28), transparent 60%),
+        radial-gradient(900px 600px at 88% 10%, rgba(251,191,36,.18), transparent 55%),
+        radial-gradient(900px 600px at 42% 110%, rgba(192,132,252,.14), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px; margin:0 auto; padding:28px 18px 60px}
+    header{display:flex; gap:16px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; margin-bottom:18px}
+    .brand{display:flex; flex-direction:column; gap:6px}
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--line);
+      border-radius:999px;
+      width:fit-content;
+      color:var(--muted);
+      font-size:13px;
+    }
+    h1{margin:8px 0 0; font-size:28px; letter-spacing:.2px; line-height:1.2}
+    .subtitle{margin:8px 0 0; color:var(--muted); max-width:72ch; font-size:14px}
+    .actions{display:flex; gap:10px; align-items:center}
+    .btn{
+      appearance:none;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      border-radius:12px;
+      padding:10px 12px;
+      cursor:pointer;
+      font-weight:600;
+      font-size:14px;
+    }
+    .btn:hover{background:rgba(255,255,255,.09); border-color:rgba(255,255,255,.16)}
+    .btn.primary{border-color:rgba(192,132,252,.38); background:linear-gradient(135deg, rgba(192,132,252,.22), rgba(251,191,36,.12))}
+    .grid{display:grid; grid-template-columns:1fr; gap:14px}
+    @media (min-width:900px){.grid{grid-template-columns:320px 1fr; align-items:start}}
+    .card{
+      background:rgba(17,24,39,.82);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(10px);
+    }
+    .toc{padding:14px; position:sticky; top:14px}
+    .toc h2{margin:0 0 10px; font-size:14px; color:var(--muted); letter-spacing:.3px; text-transform:uppercase}
+    .toc a{display:block; padding:8px 10px; border-radius:10px; color:var(--text); opacity:.92; border:1px solid transparent; font-size:14px}
+    .toc a:hover{background:rgba(255,255,255,.06); border-color:var(--line); text-decoration:none}
+    .toc .small{margin-top:10px; padding-top:10px; border-top:1px solid var(--line); color:var(--muted); font-size:12px}
+    main.card{padding:18px}
+    section{padding:14px 0; border-top:1px solid var(--line)}
+    section:first-of-type{border-top:none}
+    h3{margin:0 0 8px; font-size:18px; letter-spacing:.2px}
+    p{margin:8px 0; color:rgba(243,244,246,.95)}
+    ul{margin:8px 0 8px 20px; padding:0}
+    li{margin:6px 0; color:rgba(243,244,246,.95)}
+    .meta{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; color:var(--muted); font-size:13px}
+    .callout{
+      border:1px solid rgba(192,132,252,.30);
+      background:linear-gradient(135deg, rgba(192,132,252,.14), rgba(251,191,36,.08));
+      padding:12px;
+      border-radius:14px;
+      margin:12px 0 0;
+      color:rgba(243,244,246,.95);
+    }
+    .footer{margin-top:14px; color:var(--muted); font-size:12px; text-align:center; padding-top:14px; border-top:1px solid var(--line)}
+    @media print{
+      body{background:#fff;color:#000}
+      .card{box-shadow:none; backdrop-filter:none; background:#fff; border-color:#ddd}
+      .toc,.actions{display:none !important}
+      a{color:#000; text-decoration:none}
+      section{border-color:#e5e5e5}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="badge">Privacy Policy • Mobile Application</div>
+        <h1>Privacy Policy<br/> <span style="color:var(--accent)">Tarot AI</span></h1>
+        <div class="subtitle">
+          This Privacy Policy explains how Tarot AI collects, uses, stores, and shares information when you use AI-assisted tarot readings, card interpretations, and related entertainment features.
+        </div>
+        <div class="meta">
+          <div>Effective date: <strong>16 July 2026</strong></div>
+          <div>Company: <strong>Nexwit Ltd</strong></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn primary" onclick="window.print()">Print / PDF</button>
+        <button class="btn" onclick="copyPolicy()">Copy text</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <nav class="card toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#s1">1. Who We Are</a>
+        <a href="#s2">2. What Tarot AI Does</a>
+        <a href="#s3">3. Information We Collect</a>
+        <a href="#s4">4. How We Use Information</a>
+        <a href="#s5">5. AI Providers and Third Parties</a>
+        <a href="#s6">6. Entertainment Only and No Responsibility</a>
+        <a href="#s7">7. Data Sharing</a>
+        <a href="#s8">8. Payments</a>
+        <a href="#s9">9. Retention and Security</a>
+        <a href="#s10">10. Your Rights</a>
+        <a href="#s11">11. Children</a>
+        <a href="#s12">12. International Transfers</a>
+        <a href="#s13">13. Changes</a>
+        <a href="#s14">14. Contact</a>
+        <div class="small">This page is intended for publication as the privacy policy URL for app stores and product listings.</div>
+      </nav>
+
+      <main class="card" id="policy">
+        <section id="s1">
+          <h3>1. Who We Are</h3>
+          <p>This Privacy Policy applies to the Tarot AI application operated by <strong>Nexwit Ltd</strong>, Company No. <strong>17142062</strong>, registered in England &amp; Wales.</p>
+          <p>Registered address: <strong>35 Woodbrook Road, Loughborough, LE11 3QB, United Kingdom</strong>.</p>
+          <p>Phone: <a href="tel:+447895855769">+44 7895 855769</a>.</p>
+        </section>
+
+        <section id="s2">
+          <h3>2. What Tarot AI Does</h3>
+          <p>Tarot AI provides AI-assisted tarot readings, three-card spreads, interpretations of cards, symbolic explanations, general prompts, and entertainment content related to personal reflection, relationships, work, money, and future-oriented questions.</p>
+          <p>The application may process questions, prompts, user messages, selected topics, tarot spread context, generated interpretations, and related technical data in order to produce AI-generated responses.</p>
+          <div class="callout">Tarot AI is provided for entertainment, reflection, and creative purposes only. It is not a professional advisory service and must not be relied upon for important life, medical, legal, financial, psychological, safety, or business decisions.</div>
+        </section>
+
+        <section id="s3">
+          <h3>3. Information We Collect</h3>
+          <p>Depending on how you use Tarot AI, we may collect and process:</p>
+          <ul>
+            <li>account or profile information, if you create an account or sign in;</li>
+            <li>contact information that you provide to us, such as email address or support messages;</li>
+            <li>questions, prompts, tarot topics, selected categories, card spread context, and other content you submit to the application;</li>
+            <li>AI-generated tarot readings, card interpretations, summaries, and related outputs;</li>
+            <li>technical information such as device type, operating system, app version, logs, diagnostics, crash reports, IP address, and approximate location derived from technical data;</li>
+            <li>usage information, including features used, generation counts, subscription status, credits, and interaction events;</li>
+            <li>payment and subscription status information needed to provide paid features.</li>
+          </ul>
+        </section>
+
+        <section id="s4">
+          <h3>4. How We Use Information</h3>
+          <p>We use information to:</p>
+          <ul>
+            <li>provide, operate, maintain, and improve Tarot AI;</li>
+            <li>generate tarot readings, card interpretations, and related AI-assisted entertainment content based on your requests;</li>
+            <li>manage accounts, subscriptions, credits, limits, and access to paid features;</li>
+            <li>provide customer support and respond to enquiries;</li>
+            <li>detect, prevent, and investigate misuse, fraud, security incidents, and technical issues;</li>
+            <li>comply with legal obligations and enforce applicable terms.</li>
+          </ul>
+        </section>
+
+        <section id="s5">
+          <h3>5. AI Providers and Third Parties</h3>
+          <p>Tarot AI may use third-party artificial intelligence models, APIs, cloud infrastructure, analytics providers, payment providers, app stores, and other service providers to operate the application.</p>
+          <p>These third-party AI providers may include external and foreign neural-network services. Your prompts, questions, generated content, and related technical data may be transmitted to such providers when necessary to generate or process tarot-related output.</p>
+          <p>We do not control the internal operation, training policies, availability, accuracy, moderation decisions, refusal behavior, or technical limitations of third-party AI systems. Their services may be provided from jurisdictions outside your country.</p>
+        </section>
+
+        <section id="s6">
+          <h3>6. Entertainment Only and No Responsibility</h3>
+          <p>Tarot AI, tarot readings, card interpretations, predictions, symbolic messages, and AI-generated responses are provided strictly for entertainment, reflection, and general informational purposes. They are not facts, guarantees, professional advice, instructions, predictions that must come true, or a substitute for qualified human judgment.</p>
+          <p>AI-generated output may be inaccurate, incomplete, outdated, misleading, offensive, unsuitable, emotionally upsetting, or inappropriate for your situation. Tarot AI does not guarantee that any answer, reading, interpretation, recommendation, warning, prediction, or other output will be correct, useful, lawful, safe, suitable, reliable, complete, or error-free.</p>
+          <p>To the maximum extent permitted by law, Nexwit Ltd is not responsible for anything arising from use of Tarot AI, including but not limited to:</p>
+          <ul>
+            <li>the content, quality, accuracy, legality, originality, reliability, suitability, or usefulness of generated readings or other output;</li>
+            <li>any decisions, actions, inaction, communications, purchases, relationship choices, career choices, financial choices, health choices, legal choices, business choices, travel choices, or other conduct based on the application or generated output;</li>
+            <li>direct, indirect, incidental, consequential, special, reputational, emotional, psychological, commercial, financial, data-related, or other losses or damages;</li>
+            <li>misunderstandings, distress, disappointment, reliance, expectation, or emotional reactions caused by tarot readings or AI-generated content;</li>
+            <li>third-party claims related to content you submit or output you use, publish, share, or rely on;</li>
+            <li>errors, downtime, interruptions, limits, refusals, moderation, delays, or failures of third-party AI providers, payment providers, hosting providers, app stores, or other service providers.</li>
+          </ul>
+          <p>You are fully responsible for your own decisions and actions. You must independently review, evaluate, fact-check, and seek qualified professional advice where appropriate before relying on any information in an important context.</p>
+          <div class="callout">Do not use Tarot AI for emergency situations, medical diagnosis or treatment, legal advice, financial or investment decisions, safety decisions, or any matter where professional advice is required.</div>
+        </section>
+
+        <section id="s7">
+          <h3>7. Data Sharing</h3>
+          <p>We may share information with:</p>
+          <ul>
+            <li>AI model and API providers used to generate or process tarot readings and related content;</li>
+            <li>hosting, cloud, database, analytics, diagnostics, security, and infrastructure providers;</li>
+            <li>payment processors and app stores for subscription and billing purposes;</li>
+            <li>professional advisers, regulators, courts, law enforcement, or other parties where required by law or to protect rights and safety;</li>
+            <li>successors or buyers in connection with a business transfer, merger, restructuring, or asset sale.</li>
+          </ul>
+        </section>
+
+        <section id="s8">
+          <h3>8. Payments</h3>
+          <p>If you purchase a subscription, credits, or a paid feature, payments may be processed by an app store or third-party payment provider. We do not store full bank card details. We may receive payment status, subscription identifiers, renewal status, transaction metadata, and related billing information needed to provide paid access.</p>
+        </section>
+
+        <section id="s9">
+          <h3>9. Retention and Security</h3>
+          <p>We keep information for as long as reasonably necessary to provide Tarot AI, maintain records, resolve disputes, comply with legal obligations, improve the application, and protect our rights.</p>
+          <p>We use reasonable technical and organisational measures to protect information. However, no electronic service, network, storage system, AI provider, or online platform can be guaranteed to be completely secure or error-free.</p>
+        </section>
+
+        <section id="s10">
+          <h3>10. Your Rights</h3>
+          <p>Depending on your location and applicable law, you may have rights to request access, correction, deletion, restriction, objection, portability, or withdrawal of consent in relation to your personal data.</p>
+          <p>To exercise your rights, contact us using the details below. We may need to verify your identity before responding.</p>
+        </section>
+
+        <section id="s11">
+          <h3>11. Children</h3>
+          <p>Tarot AI is not intended for children under the age required by applicable law to use online services without parental consent. If you believe a child has provided personal data to us without appropriate consent, please contact us.</p>
+        </section>
+
+        <section id="s12">
+          <h3>12. International Transfers</h3>
+          <p>Because Tarot AI may use foreign cloud, AI, analytics, payment, and infrastructure providers, your information may be processed in countries outside the United Kingdom or your country of residence. Where required, we rely on appropriate legal mechanisms or safeguards for such transfers.</p>
+        </section>
+
+        <section id="s13">
+          <h3>13. Changes to This Policy</h3>
+          <p>We may update this Privacy Policy from time to time. The updated version will be published on this page with a new effective date. Continued use of Tarot AI after publication means that the updated policy applies to your use of the application.</p>
+        </section>
+
+        <section id="s14">
+          <h3>14. Contact</h3>
+          <p><strong>Nexwit Ltd</strong><br/>
+             Company No. 17142062<br/>
+             Registered in England &amp; Wales<br/>
+             35 Woodbrook Road, Loughborough, LE11 3QB, United Kingdom<br/>
+             Phone: <a href="tel:+447895855769">+44 7895 855769</a></p>
+          <div class="footer">
+            © <span id="year"></span> Tarot AI. All rights reserved.
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function copyPolicy() {
+      const el = document.getElementById('policy');
+      const text = el.innerText.replace(/\n{3,}/g, "\n\n").trim();
+      navigator.clipboard.writeText(text)
+        .then(() => toast("Copied"))
+        .catch(() => toast("Copy failed"));
+    }
+
+    function toast(msg){
+      let t = document.getElementById('toast');
+      if(!t){
+        t = document.createElement('div');
+        t.id = 'toast';
+        t.style.position = 'fixed';
+        t.style.left = '50%';
+        t.style.bottom = '22px';
+        t.style.transform = 'translateX(-50%)';
+        t.style.padding = '10px 12px';
+        t.style.borderRadius = '12px';
+        t.style.background = 'rgba(17,24,39,.92)';
+        t.style.border = '1px solid rgba(255,255,255,.14)';
+        t.style.color = 'rgba(243,244,246,.98)';
+        t.style.backdropFilter = 'blur(10px)';
+        t.style.boxShadow = '0 12px 30px rgba(0,0,0,.35)';
+        t.style.fontWeight = '600';
+        t.style.zIndex = '9999';
+        document.body.appendChild(t);
+      }
+      t.textContent = msg;
+      t.style.opacity = '1';
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(()=>{ t.style.opacity='0'; }, 1800);
+    }
+  </script>
+</body>
+</html>
